@@ -1,4 +1,4 @@
-var CACHE_NAME = "verification-app-v1";
+var CACHE_NAME = "verification-app-v2";
 var APP_FILES = [
   "./",
   "./index.html",
